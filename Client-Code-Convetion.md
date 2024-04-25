@@ -46,7 +46,7 @@ int m_randomSeed;
 // 클래스 static
 static int s_randomSeed;
 // 클래스 static 인스턴스
-static WorldManager instance;
+static public WorldManager instance;
 ```
 
 - bool 변수 이름, 지역변수 이름
