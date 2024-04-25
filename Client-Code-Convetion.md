@@ -39,12 +39,14 @@
 - 멤버변수 이름
 
 ```c
-//글로벌 변수
+// 글로벌 변수
 int g_randomSeed;
-//클래스 멤버변수
+// 클래스 멤버변수
 int m_randomSeed;
-//클래스 static
+// 클래스 static
 static int s_randomSeed;
+// 클래스 static 인스턴스
+static WorldManager instance;
 ```
 
 - bool 변수 이름, 지역변수 이름
