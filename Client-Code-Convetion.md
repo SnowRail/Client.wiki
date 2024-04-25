@@ -1,10 +1,12 @@
 ## 참고
 
 ---
+- [표기법 - 스네이크 케이스, 파스칼 케이스, 카멜 케이스](https://velog.io/@leyuri/표기법-스네이크-케이스-파스칼-케이스-카멜-케이스)
+- [팀프로젝트 유니티 코드컨벤션](https://velog.io/@leems0416/프로젝트의-유니티-코드컨벤션)
 
-[[표기법 - 스네이크 케이스, 파스칼 케이스, 카멜 케이스](https://velog.io/@leyuri/%ED%91%9C%EA%B8%B0%EB%B2%95-%EC%8A%A4%EB%84%A4%EC%9D%B4%ED%81%AC-%EC%BC%80%EC%9D%B4%EC%8A%A4-%ED%8C%8C%EC%8A%A4%EC%B9%BC-%EC%BC%80%EC%9D%B4%EC%8A%A4-%EC%B9%B4%EB%A9%9C-%EC%BC%80%EC%9D%B4%EC%8A%A4)](https://velog.io/@leyuri/표기법-스네이크-케이스-파스칼-케이스-카멜-케이스)
+<br/>
 
-[[팀프로젝트 유니티 코드컨벤션](https://velog.io/@leems0416/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%9D%98-%EC%9C%A0%EB%8B%88%ED%8B%B0-%EC%BD%94%EB%93%9C%EC%BB%A8%EB%B2%A4%EC%85%98)](https://velog.io/@leems0416/프로젝트의-유니티-코드컨벤션)
+---
 
 - **스네이크 케이스(snake case)**
     
