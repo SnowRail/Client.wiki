@@ -141,16 +141,10 @@ bool GetBool()
 #region PrivateVariables
 #endregion
 
-#region Protected Variables
-#endregion
-
 #region PublicVariables
 #endregion
 
 #region PrivateMethod
-#endregion
-
-#region ProtectedMethod
 #endregion
 
 #region PublicMethod
