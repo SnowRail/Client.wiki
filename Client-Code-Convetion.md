@@ -37,20 +37,13 @@
 
 ---
 
-- 멤버변수 이름
+- 클래스 static 인스턴스
 
 ```c
-// 글로벌 변수
-int g_randomSeed;
-// 클래스 멤버변수
-int m_randomSeed;
-// 클래스 static
-static int s_randomSeed;
-// 클래스 static 인스턴스
 static public WorldManager instance;
 ```
 
-- bool 변수 이름, 지역변수 이름
+- bool 변수 이름, 지역변수 이름, 멤버변수 이름
 
 ```c
 bool isThirsty;
@@ -158,11 +151,6 @@ enum PlayerState
 {
     Idle, Dead, OnNomad, Connected
 }
-```
-
-```c
-//TODO<이름> - 할일 , 내용 - 날짜
-//TODO<임현준> - 이따가 야근 해야함 - 20220728
 ```
 
 <br/>
